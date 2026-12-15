@@ -2,7 +2,7 @@ EVERPAGE PRESS WEBSITE  (100% free)
 ===================================
 index.html  = the whole website (one page)
 assets/     = logo, book covers, inside pages, FREE puzzle pack PDF
-Rebuild images + PDF:  python _Automation/make_website.py
+Rebuild images + PDF:  python AUTOMATION/make_website.py
 
 PUT IT ONLINE FOR FREE (GitHub Pages - no cost, no ads)
 1. Make a free account at github.com (use the brand email, not a personal name).
