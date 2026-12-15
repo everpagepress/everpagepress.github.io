@@ -193,6 +193,15 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease, transform .7s ease}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+.tag span,.tagline span,.nw{white-space:nowrap}
+.tag i,.tagline i,footer .dot{font-style:normal}
+@media(max-width:520px){
+  .tag span,.tagline span{display:block;line-height:2}
+  .tag i,.tagline i,footer .dot{display:none}
+  footer .nw{display:block}
+  footer .wrap{flex-direction:column;text-align:center;justify-content:center}
+}
 </style>
 </head>
 <body>
@@ -231,7 +240,7 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
         <a class="btn btn-ink" href="#books">Explore our books</a>
         <a class="btn btn-line" href="#free">Get the free puzzle pack</a>
       </div>
-      <div class="tag">EVERY AGE · EVERY MIND · EVERY PAGE</div>
+      <div class="tag"><span>EVERY AGE</span><i> · </i><span>EVERY MIND</span><i> · </i><span>EVERY PAGE</span></div>
     </div>
     <div class="stack" aria-hidden="true">
       <img src="assets/cover-star_base_nova.jpg" alt="">
@@ -381,8 +390,8 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
 
 <footer>
   <div class="wrap">
-    <div>© 2026 Everpage Press · Books for Every Generation</div>
-    <div class="tagline">EVERY AGE · EVERY MIND · EVERY PAGE</div>
+    <div><span class="nw">© 2026 Everpage Press</span><i class="dot"> · </i><span class="nw">Books for Every Generation</span></div>
+    <div class="tagline"><span>EVERY AGE</span><i> · </i><span>EVERY MIND</span><i> · </i><span>EVERY PAGE</span></div>
   </div>
 </footer>
 
