@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Everpage Press · Books for Every Generation</title>
 <meta name="description" content="Everpage Press makes activity books, puzzle books and journals for curious minds of every age. Download our free Brain Games Puzzle Pack.">
-<link rel="icon" href="assets/favicon.png">
+<link rel="icon" href="assets/favicon-blue.png">
 <meta property="og:title" content="Everpage Press · Books for Every Generation">
 <meta property="og:description" content="Activity books, puzzle books and journals for every age. Free printable puzzle pack inside.">
-<meta property="og:image" content="assets/favicon.png">
+<meta property="og:image" content="assets/favicon-blue.png">
 <style>
 :root{
-  --cream:#EFE5D3; --paper:#F8F3EA; --ink:#1F1B18; --terra:#B8603A; --gold:#B8955A;
+  --cream:#EAF4FC; --paper:#FFFFFF; --ink:#1B2A41; --terra:#2F6DB5; --gold:#B8955A;
   --teal:#26847C; --sun:#E8A830; --sky:#407CBC; --plum:#76529E; --berry:#C4485C;
   --serif:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
   --sans:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
@@ -29,7 +29,7 @@ h2{font-size:clamp(2rem,4vw,2.9rem);margin:.4rem 0 1rem}
 .rule:before,.rule:after{content:"";width:90px;height:2px;background:currentColor}
 .rule i{width:12px;height:12px;border:2px solid currentColor;transform:rotate(45deg)}
 .btn{display:inline-block;padding:15px 30px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;letter-spacing:.02em;transition:transform .15s ease, box-shadow .15s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(60,40,20,.18)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(20,45,80,.18)}
 .btn-terra{background:var(--terra);color:#fff}
 .btn-ink{background:var(--ink);color:var(--cream)}
 .btn-line{border:2px solid var(--ink);color:var(--ink)}
@@ -37,7 +37,7 @@ section{padding:96px 0}
 .center{text-align:center}
 
 /* nav */
-nav{position:sticky;top:0;z-index:10;background:rgba(239,229,211,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,96,58,.25)}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid rgba(47,109,181,.18)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
 .brand img{height:44px}
@@ -54,11 +54,11 @@ nav .btn{padding:10px 20px;font-size:.9rem}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
 .hero h1{font-size:clamp(2.6rem,5.6vw,4.4rem);margin:14px 0 18px}
 .hero h1 em{color:var(--terra);font-style:italic}
-.hero p.lead{font-family:var(--serif);font-size:1.3rem;color:#5a4a3d;max-width:34rem;margin-bottom:32px}
+.hero p.lead{font-family:var(--serif);font-size:1.3rem;color:#3E5068;max-width:34rem;margin-bottom:32px}
 .hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
 .tag{margin-top:34px;font-size:.8rem;letter-spacing:.3em;color:var(--terra);font-weight:600}
 .stack{position:relative;height:520px}
-.stack img{position:absolute;width:56%;border-radius:6px;box-shadow:0 24px 50px rgba(50,30,10,.28)}
+.stack img{position:absolute;width:56%;border-radius:6px;box-shadow:0 24px 50px rgba(15,35,70,.28)}
 .stack img:nth-child(1){left:0;top:40px;transform:rotate(-8deg)}
 .stack img:nth-child(2){left:22%;top:0;transform:rotate(-2deg);z-index:2}
 .stack img:nth-child(3){right:0;top:60px;transform:rotate(7deg);z-index:1}
@@ -73,22 +73,22 @@ nav .btn{padding:10px 20px;font-size:.9rem}
 
 /* books */
 .books{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:40px}
-.book{background:var(--paper);border-radius:22px;padding:22px;box-shadow:0 14px 34px rgba(60,40,20,.10);display:flex;flex-direction:column;transition:transform .2s ease}
+.book{background:var(--paper);border-radius:22px;padding:22px;box-shadow:0 14px 34px rgba(20,45,80,.10);display:flex;flex-direction:column;transition:transform .2s ease}
 .book:hover{transform:translateY(-6px)}
-.book img{border-radius:6px;box-shadow:0 10px 24px rgba(50,30,10,.22);margin-bottom:18px}
+.book img{border-radius:6px;box-shadow:0 10px 24px rgba(15,35,70,.22);margin-bottom:18px}
 .book .age{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#fff;padding:5px 12px;border-radius:999px;align-self:flex-start}
 .book h3{font-size:1.28rem;margin:12px 0 8px}
-.book p{font-size:.95rem;color:#5d5045;flex:1}
+.book p{font-size:.95rem;color:#44566E;flex:1}
 .book .btn{margin-top:18px;text-align:center;padding:12px 18px;font-size:.92rem}
-.book .soon{margin-top:18px;text-align:center;font-size:.85rem;color:#8a7a6a;font-style:italic}
+.book .soon{margin-top:18px;text-align:center;font-size:.85rem;color:#6F8096;font-style:italic}
 @media(max-width:980px){.books{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.books{grid-template-columns:1fr}}
 
 /* inside */
 .inside{background:var(--paper)}
 .pages{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
-.pages figure{background:#fff;padding:10px;border-radius:10px;box-shadow:0 12px 28px rgba(60,40,20,.12);transform:rotate(var(--r))}
-.pages figcaption{font-size:.85rem;text-align:center;padding-top:8px;color:#6b5c50}
+.pages figure{background:#fff;padding:10px;border-radius:10px;box-shadow:0 12px 28px rgba(20,45,80,.12);transform:rotate(var(--r))}
+.pages figcaption{font-size:.85rem;text-align:center;padding-top:8px;color:#55677E}
 @media(max-width:860px){.pages{grid-template-columns:repeat(2,1fr)}}
 
 /* free pack */
@@ -108,17 +108,17 @@ nav .btn{padding:10px 20px;font-size:.9rem}
 
 /* about */
 .about .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:40px}
-.card{background:var(--paper);border-radius:22px;padding:34px 30px;box-shadow:0 12px 30px rgba(60,40,20,.08);border-top:5px solid var(--c)}
+.card{background:var(--paper);border-radius:22px;padding:34px 30px;box-shadow:0 12px 30px rgba(20,45,80,.08);border-top:5px solid var(--c)}
 .card h3{font-size:1.4rem;margin-bottom:10px}
-.card p{color:#5d5045}
+.card p{color:#44566E}
 @media(max-width:860px){.about .grid{grid-template-columns:1fr}}
 
 /* follow */
-.follow{background:var(--terra);color:var(--cream);text-align:center;padding:90px 0}
+.follow{background:linear-gradient(180deg,#2F6DB5,#245A99);color:var(--cream);text-align:center;padding:90px 0}
 .follow img{height:120px;margin:0 auto 18px}
 .follow h2{color:#fff}
 .follow p{font-family:var(--serif);font-size:1.25rem;max-width:36rem;margin:0 auto 30px}
-.follow .btn{background:var(--cream);color:var(--ink)}
+.follow .btn{background:#FFFFFF;color:var(--ink)}
 
 footer{background:var(--ink);color:#cbbca6;padding:46px 0;font-size:.9rem}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
@@ -126,11 +126,16 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
 
 /* ---------- lively layer ---------- */
 .hero{background:
-  radial-gradient(circle at 8% 18%, rgba(38,132,124,.16) 0 160px, transparent 161px),
-  radial-gradient(circle at 92% 85%, rgba(232,168,48,.20) 0 220px, transparent 221px),
-  radial-gradient(circle at 55% 105%, rgba(196,72,92,.12) 0 180px, transparent 181px),
-  var(--cream)}
-.floaters span{position:absolute;font-size:2.2rem;opacity:.9;animation:float 7s ease-in-out infinite;pointer-events:none;filter:drop-shadow(0 6px 8px rgba(60,40,20,.15))}
+  radial-gradient(circle at 8% 18%, rgba(64,124,188,.16) 0 160px, transparent 161px),
+  radial-gradient(circle at 92% 85%, rgba(232,168,48,.22) 0 220px, transparent 221px),
+  radial-gradient(circle at 55% 105%, rgba(38,132,124,.10) 0 180px, transparent 181px),
+  linear-gradient(180deg, #D6EBFA 0%, #EEF7FE 60%, #FFFFFF 100%)}
+.make{background:#FFFFFF}
+#books{background:var(--cream)}
+.about{background:var(--cream)}
+.card{background:#FFFFFF}
+.book{background:#FFFFFF}
+.floaters span{position:absolute;font-size:2.2rem;opacity:.9;animation:float 7s ease-in-out infinite;pointer-events:none;filter:drop-shadow(0 6px 8px rgba(20,45,80,.15))}
 .floaters .shape{border-radius:50%;opacity:.55}
 @keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-18px) rotate(8deg)}}
 .stack img{transition:transform .35s ease}
@@ -149,8 +154,8 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
 
 .make{padding-bottom:40px}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px;text-align:left}
-.tile{border-radius:26px;padding:26px 26px 24px;color:#fff;position:relative;overflow:hidden;transition:transform .25s ease, box-shadow .25s ease;box-shadow:0 12px 26px rgba(60,40,20,.12)}
-.tile:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 20px 36px rgba(60,40,20,.2)}
+.tile{border-radius:26px;padding:26px 26px 24px;color:#fff;position:relative;overflow:hidden;transition:transform .25s ease, box-shadow .25s ease;box-shadow:0 12px 26px rgba(20,45,80,.12)}
+.tile:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 20px 36px rgba(20,45,80,.2)}
 .tile .em{font-size:2.6rem;display:inline-block;line-height:1;margin-bottom:14px;}
 .tile h3{font-family:var(--sans);font-size:1.3rem;font-weight:800}
 .tile small{position:absolute;top:24px;right:24px;font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;opacity:.92}
@@ -167,12 +172,12 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
 
 .play{background:var(--sun);position:relative;overflow:hidden}
 .play .kicker{color:var(--ink)}
-.game{max-width:760px;margin:30px auto 0;background:var(--paper);border-radius:30px;padding:40px 34px;box-shadow:0 20px 44px rgba(60,40,20,.2)}
+.game{max-width:760px;margin:30px auto 0;background:var(--paper);border-radius:30px;padding:40px 34px;box-shadow:0 20px 44px rgba(20,45,80,.2)}
 .seq{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:10px 0 24px}
 .seq span,.seq input{width:78px;height:78px;border-radius:18px;border:4px solid var(--teal);background:#fff;font:800 1.7rem var(--sans);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--ink)}
 .seq span{animation:pop .45s ease both}
 .seq input{border-color:var(--terra);border-style:dashed;outline:none}
-.seq input:focus{border-style:solid;box-shadow:0 0 0 5px rgba(184,96,58,.2)}
+.seq input:focus{border-style:solid;box-shadow:0 0 0 5px rgba(47,109,181,.2)}
 @keyframes pop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
 .game .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .game button{font:700 1rem var(--sans);border:0;border-radius:999px;padding:13px 26px;cursor:pointer;transition:transform .15s}
@@ -193,7 +198,7 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/logo-mark.png" alt="Everpage Press logo"><span>EVERPAGE PRESS</span></a>
+    <a class="brand" href="#top"><img src="assets/logo-mark-blue.png" alt="Everpage Press logo"><span>EVERPAGE PRESS</span></a>
     <ul>
       <li class="hide"><a href="#books">Books</a></li>
       <li class="hide"><a href="#play">Play</a></li>
@@ -320,7 +325,7 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
         <button id="next">New puzzle</button>
       </div>
       <div id="msg" aria-live="polite"></div>
-      <p style="font-size:.9rem;color:#7a6a5c;margin-top:6px">Want more? Grab the free printable pack below.</p>
+      <p style="font-size:.9rem;color:#5F7086;margin-top:6px">Want more? Grab the free printable pack below.</p>
     </div>
   </div>
 </section>
@@ -354,7 +359,7 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
     <div class="kicker">About us</div>
     <h2>Every page should be worth turning</h2>
     <div class="rule"><i></i></div>
-    <p style="max-width:44rem;margin:0 auto;font-family:var(--serif);font-size:1.2rem;color:#5a4a3d">Screens are everywhere and attention is short. A good book still does what nothing else can: it makes us slow down, think, imagine and connect. That's why we make books that invite children to think, families to talk, and every reader to play and discover something new.</p>
+    <p style="max-width:44rem;margin:0 auto;font-family:var(--serif);font-size:1.2rem;color:#3E5068">Screens are everywhere and attention is short. A good book still does what nothing else can: it makes us slow down, think, imagine and connect. That's why we make books that invite children to think, families to talk, and every reader to play and discover something new.</p>
     <div class="grid reveal" style="text-align:left">
       <div class="card" style="--c:var(--teal)"><h3>Crafted with care</h3><p>Every page is designed, checked and refined before it reaches a reader.</p></div>
       <div class="card" style="--c:var(--sun)"><h3>Learning through play</h3><p>Puzzles, stories and challenges that build real skills: maths, money, logic and reading.</p></div>
@@ -363,10 +368,10 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
   </div>
 </section>
 
-<svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" style="background:var(--cream)" aria-hidden="true"><path d="M0,45 C260,0 520,70 760,35 C1000,0 1240,60 1440,30 L1440,70 L0,70 Z" fill="#B8603A"/></svg>
+<svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" style="background:var(--cream)" aria-hidden="true"><path d="M0,45 C260,0 520,70 760,35 C1000,0 1240,60 1440,30 L1440,70 L0,70 Z" fill="#2F6DB5"/></svg>
 <section class="follow">
   <div class="wrap">
-    <img src="assets/logo-mark-cream.png" alt="">
+    <img src="assets/logo-mark-white.png" alt="">
     <h2>New puzzles every week</h2>
     <p>Brain games, screen-free ideas and fun facts for curious families. Follow along on Instagram.</p>
     <a class="btn" href="https://www.instagram.com/everpagepress/" target="_blank" rel="noopener">Follow @everpagepress</a>
