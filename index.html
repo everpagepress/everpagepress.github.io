@@ -123,6 +123,71 @@ nav .btn{padding:10px 20px;font-size:.9rem}
 footer{background:var(--ink);color:#cbbca6;padding:46px 0;font-size:.9rem}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
 footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-weight:600}
+
+/* ---------- lively layer ---------- */
+.hero{background:
+  radial-gradient(circle at 8% 18%, rgba(38,132,124,.16) 0 160px, transparent 161px),
+  radial-gradient(circle at 92% 85%, rgba(232,168,48,.20) 0 220px, transparent 221px),
+  radial-gradient(circle at 55% 105%, rgba(196,72,92,.12) 0 180px, transparent 181px),
+  var(--cream)}
+.floaters span{position:absolute;font-size:2.2rem;opacity:.9;animation:float 7s ease-in-out infinite;pointer-events:none;filter:drop-shadow(0 6px 8px rgba(60,40,20,.15))}
+.floaters .shape{border-radius:50%;opacity:.55}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-18px) rotate(8deg)}}
+.stack img{transition:transform .35s ease}
+.stack:hover img:nth-child(1){transform:rotate(-12deg) translateX(-16px)}
+.stack:hover img:nth-child(3){transform:rotate(11deg) translateX(16px)}
+.stack:hover img:nth-child(2){transform:rotate(0) translateY(-10px) scale(1.03)}
+.hero h1 em{background:linear-gradient(transparent 62%, rgba(232,168,48,.45) 62%);padding:0 4px}
+.btn-ink:hover,.btn-terra:hover,.btn-sun:hover{animation:wiggle .5s ease}
+@keyframes wiggle{0%,100%{rotate:0deg}25%{rotate:-2deg}75%{rotate:2deg}}
+
+.marquee{background:var(--ink);color:var(--cream);overflow:hidden;padding:22px 0;white-space:nowrap}
+.marquee-track{display:inline-flex;gap:56px;animation:scroll 32s linear infinite;padding-left:56px}
+.marquee-track div{display:inline-flex;align-items:center;gap:12px;font-weight:600;letter-spacing:.08em;font-size:1.02rem}
+.marquee-track b{width:14px;height:14px;border-radius:50%;display:inline-block}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+.make{padding-bottom:40px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px;text-align:left}
+.tile{border-radius:26px;padding:26px 26px 24px;color:#fff;position:relative;overflow:hidden;transition:transform .25s ease, box-shadow .25s ease;box-shadow:0 12px 26px rgba(60,40,20,.12)}
+.tile:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 20px 36px rgba(60,40,20,.2)}
+.tile .em{font-size:2.6rem;display:block;margin-bottom:6px;transition:transform .3s ease}
+.tile:hover .em{transform:scale(1.2) rotate(-10deg)}
+.tile h3{font-family:var(--sans);font-size:1.3rem;font-weight:800}
+.tile small{position:absolute;top:24px;right:24px;font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;opacity:.92}
+.tile p{font-size:.95rem;opacity:.95;margin-top:4px}
+.tile:after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.14)}
+.tile.dark{color:var(--ink)}
+@media(max-width:860px){.tiles{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.tiles{grid-template-columns:1fr}}
+
+.book{border-top:6px solid var(--bc,var(--terra))}
+.book:hover{transform:translateY(-8px) rotate(-.6deg)}
+.book img{transition:transform .3s ease}
+.book:hover img{transform:scale(1.03) rotate(1deg)}
+
+.play{background:var(--sun);position:relative;overflow:hidden}
+.play .kicker{color:var(--ink)}
+.game{max-width:760px;margin:30px auto 0;background:var(--paper);border-radius:30px;padding:40px 34px;box-shadow:0 20px 44px rgba(60,40,20,.2)}
+.seq{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:10px 0 24px}
+.seq span,.seq input{width:78px;height:78px;border-radius:18px;border:4px solid var(--teal);background:#fff;font:800 1.7rem var(--sans);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--ink)}
+.seq span{animation:pop .45s ease both}
+.seq input{border-color:var(--terra);border-style:dashed;outline:none}
+.seq input:focus{border-style:solid;box-shadow:0 0 0 5px rgba(184,96,58,.2)}
+@keyframes pop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
+.game .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.game button{font:700 1rem var(--sans);border:0;border-radius:999px;padding:13px 26px;cursor:pointer;transition:transform .15s}
+.game button:hover{transform:translateY(-2px)}
+#check{background:var(--teal);color:#fff}#hint{background:var(--cream);color:var(--ink)}#next{background:var(--ink);color:var(--cream)}
+#msg{min-height:2em;margin-top:18px;font-weight:700;font-size:1.1rem}
+.shake{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:50}
+
+.wave{display:block;width:100%;height:70px;margin-bottom:-1px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease, transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -132,6 +197,7 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
     <a class="brand" href="#top"><img src="assets/logo-mark.png" alt="Everpage Press logo"><span>EVERPAGE PRESS</span></a>
     <ul>
       <li class="hide"><a href="#books">Books</a></li>
+      <li class="hide"><a href="#play">Play</a></li>
       <li class="hide"><a href="#inside">Look inside</a></li>
       <li class="hide"><a href="#about">About</a></li>
       <li><a class="btn btn-terra" href="#free">Free puzzle pack</a></li>
@@ -140,6 +206,17 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
 </nav>
 
 <header class="hero" id="top">
+  <div class="floaters" aria-hidden="true">
+    <span style="left:2%;top:4%;animation-delay:0s">🧩</span>
+    <span style="left:44%;top:8%;animation-delay:1.2s;font-size:1.8rem">⭐</span>
+    <span style="left:2%;bottom:10%;animation-delay:2s">🔍</span>
+    <span style="right:3%;top:6%;animation-delay:.6s">📚</span>
+    <span style="right:6%;bottom:6%;animation-delay:1.8s">🚀</span>
+    <span style="left:40%;bottom:6%;animation-delay:2.6s;font-size:1.9rem">💡</span>
+    <span class="shape" style="left:30%;top:16%;width:18px;height:18px;background:var(--berry);animation-delay:.4s"></span>
+    <span class="shape" style="left:52%;top:70%;width:24px;height:24px;background:var(--sky);animation-delay:1.4s"></span>
+    <span class="shape" style="right:22%;top:12%;width:16px;height:16px;background:var(--teal);animation-delay:2.2s"></span>
+  </div>
   <div class="wrap">
     <div>
       <div class="kicker">Independent publisher · Books for every generation</div>
@@ -159,15 +236,23 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
   </div>
 </header>
 
-<div class="strip">
-  <div class="wrap">
-    <div><b style="background:var(--teal)"></b>Brain games</div>
-    <div><b style="background:var(--sun)"></b>Screen-free fun</div>
-    <div><b style="background:var(--sky)"></b>Real-life skills</div>
-    <div><b style="background:var(--plum)"></b>Escape adventures</div>
-    <div><b style="background:var(--berry)"></b>For every age</div>
+<div class="marquee" aria-label="What we make"><div class="marquee-track"><div><b style="background:var(--teal)"></b>Brain games</div><div><b style="background:var(--sun)"></b>Screen-free fun</div><div><b style="background:var(--sky)"></b>Real-life skills</div><div><b style="background:var(--plum)"></b>Escape adventures</div><div><b style="background:var(--berry)"></b>Large-print puzzles</div><div><b style="background:var(--gold)"></b>Planners &amp; journals</div><div><b style="background:var(--terra)"></b>For every age</div><div><b style="background:var(--teal)"></b>Brain games</div><div><b style="background:var(--sun)"></b>Screen-free fun</div><div><b style="background:var(--sky)"></b>Real-life skills</div><div><b style="background:var(--plum)"></b>Escape adventures</div><div><b style="background:var(--berry)"></b>Large-print puzzles</div><div><b style="background:var(--gold)"></b>Planners &amp; journals</div><div><b style="background:var(--terra)"></b>For every age</div></div></div>
+
+<section class="make" id="make">
+  <div class="wrap center">
+    <div class="kicker reveal">What we make</div>
+    <h2 class="reveal">Something for every age</h2>
+    <div class="rule"><i></i></div>
+    <div class="tiles">
+      <div class="tile reveal" style="background:var(--teal)"><small>Kids</small><span class="em">🧩</span><h3>Puzzle &amp; activity books</h3><p>Mazes, codes, word hunts and brain games.</p></div>
+      <div class="tile reveal" style="background:var(--plum)"><small>Kids</small><span class="em">🔐</span><h3>Escape-room adventures</h3><p>A story, a robot friend and puzzles that unlock each room.</p></div>
+      <div class="tile reveal dark" style="background:var(--sun)"><small>Kids &amp; teens</small><span class="em">💰</span><h3>Money &amp; life skills</h3><p>Earning, saving, budgeting and real-life missions.</p></div>
+      <div class="tile reveal" style="background:var(--sky)"><small>Grown-ups</small><span class="em">🔍</span><h3>Large-print puzzles</h3><p>Sudoku and word searches that are easy on the eyes.</p></div>
+      <div class="tile reveal" style="background:var(--berry)"><small>Grown-ups</small><span class="em">📅</span><h3>Planners &amp; trackers</h3><p>Simple pages to keep bills and plans in order.</p></div>
+      <div class="tile reveal dark" style="background:var(--gold)"><small>On the way</small><span class="em">📓</span><h3>Journals &amp; more</h3><p>New titles for families are on the way.</p></div>
+    </div>
   </div>
-</div>
+</section>
 
 <section id="books">
   <div class="wrap center">
@@ -175,33 +260,33 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
     <h2>For kids, teens and grown-ups</h2>
     <div class="rule"><i></i></div>
     <div class="books" style="text-align:left">
-      <article class="book">
+      <article class="book reveal" style="--bc:var(--sun)">
         <img src="assets/cover-money_quest.jpg" alt="Money Quest on Coin Island book cover">
         <span class="age" style="background:var(--sun)">Ages 8-12</span>
         <h3>Money Quest on Coin Island</h3>
         <p>A money adventure across 9 islands and 45 missions. Kids earn, save, budget and learn to spot scams, all without a screen.</p>
         <a class="btn btn-terra" href="https://www.amazon.com/dp/B0HV7HP5GJ" target="_blank" rel="noopener">View on Amazon</a>
       </article>
-      <article class="book">
+      <article class="book reveal" style="--bc:var(--sky)">
         <img src="assets/cover-star_base_nova.jpg" alt="Escape from Star Base Nova book cover">
         <span class="age" style="background:var(--sky)">Ages 7-10</span>
         <h3>Escape from Star Base Nova</h3>
         <p>An escape-room puzzle adventure in space: 16 rooms, 38 puzzles and 2 secret codes. Book 1 of Escape with Bolt.</p>
         <a class="btn btn-terra" href="https://www.amazon.com/dp/B0HVJ5KJSL" target="_blank" rel="noopener">View on Amazon</a>
       </article>
-      <article class="book">
+      <article class="book reveal" style="--bc:var(--teal)">
         <img src="assets/cover-sunken_submarine.jpg" alt="Escape the Sunken Submarine book cover">
         <span class="age" style="background:var(--teal)">Ages 7-10</span>
         <h3>Escape the Sunken Submarine</h3>
         <p>Race through 16 rooms of a submarine on the sea floor with 37 puzzles: mazes, Morse code, mini sudoku and more. Book 2 of Escape with Bolt.</p>
-        <div class="soon">Amazon link coming soon</div>
+        <a class="btn btn-terra" href="https://www.amazon.com/dp/B0HVXJMF56" target="_blank" rel="noopener">View on Amazon</a>
       </article>
-      <article class="book">
+      <article class="book reveal" style="--bc:var(--plum)">
         <img src="assets/cover-life_quest.jpg" alt="Life Quest book cover">
         <span class="age" style="background:var(--plum)">Teens 13-17</span>
         <h3>Life Quest</h3>
         <p>A 30-day level-up challenge for teens: real-life skills like money, cooking, online safety and goals, in 6 levels and 30 missions.</p>
-        <div class="soon">Amazon link coming soon</div>
+        <a class="btn btn-terra" href="https://www.amazon.com/dp/B0HVXGF6DD" target="_blank" rel="noopener">View on Amazon</a>
       </article>
     </div>
   </div>
@@ -213,7 +298,7 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
     <h2>Real pages. No surprises.</h2>
     <div class="rule"><i></i></div>
     <p style="max-width:40rem;margin:0 auto">A peek inside <em>Money Quest on Coin Island</em>: word hunts, mazes, money stories and logic puzzles, in full colour.</p>
-    <div class="pages">
+    <div class="pages reveal">
       <figure style="--r:-2deg"><img src="assets/inside-mq-12.jpg" alt="Money word hunt page"><figcaption>Money Word Hunt</figcaption></figure>
       <figure style="--r:1.5deg"><img src="assets/inside-mq-19.jpg" alt="Maze page"><figcaption>Race to the Job Hut</figcaption></figure>
       <figure style="--r:-1deg"><img src="assets/inside-mq-24.jpg" alt="Saving story page"><figcaption>Mo vs. Shelly</figcaption></figure>
@@ -222,6 +307,25 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
   </div>
 </section>
 
+<svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" style="background:var(--paper)" aria-hidden="true"><path d="M0,40 C240,80 480,0 720,30 C960,60 1200,10 1440,40 L1440,70 L0,70 Z" fill="#E8A830"/></svg>
+<section class="play" id="play">
+  <div class="wrap center">
+    <div class="kicker">Puzzle of the day</div>
+    <h2>Can you crack it?</h2>
+    <div class="game reveal">
+      <p id="prompt" style="font-family:var(--serif);font-size:1.25rem">What number comes next?</p>
+      <div class="seq" id="seq"></div>
+      <div class="row">
+        <button id="check">Check my answer</button>
+        <button id="hint">Hint</button>
+        <button id="next">New puzzle</button>
+      </div>
+      <div id="msg" aria-live="polite"></div>
+      <p style="font-size:.9rem;color:#7a6a5c;margin-top:6px">Want more? Grab the free printable pack below.</p>
+    </div>
+  </div>
+</section>
+<svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" style="background:#E8A830" aria-hidden="true"><path d="M0,30 C300,70 520,0 760,35 C1000,70 1220,15 1440,35 L1440,70 L0,70 Z" fill="#26847C"/></svg>
 <section class="free" id="free">
   <div class="wrap">
     <div>
@@ -237,7 +341,7 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
       <a class="btn btn-sun" href="assets/Everpage-Press-Free-Puzzle-Pack.pdf" download>Download the free pack (PDF)</a>
       <p class="small">No sign-up needed. 7 pages, US Letter, free for home and classroom use.</p>
     </div>
-    <div class="previews">
+    <div class="previews reveal">
       <img src="assets/pack-preview-1.jpg" alt="Puzzle pack cover">
       <img src="assets/pack-preview-2.jpg" alt="Number patterns page">
       <img src="assets/pack-preview-3.jpg" alt="Secret code page">
@@ -252,7 +356,7 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
     <h2>Every page should be worth turning</h2>
     <div class="rule"><i></i></div>
     <p style="max-width:44rem;margin:0 auto;font-family:var(--serif);font-size:1.2rem;color:#5a4a3d">Screens are everywhere and attention is short. A good book still does what nothing else can: it makes us slow down, think, imagine and connect. That's why we make books that invite children to think, families to talk, and every reader to play and discover something new.</p>
-    <div class="grid" style="text-align:left">
+    <div class="grid reveal" style="text-align:left">
       <div class="card" style="--c:var(--teal)"><h3>Crafted with care</h3><p>Every page is designed, checked and refined before it reaches a reader.</p></div>
       <div class="card" style="--c:var(--sun)"><h3>Learning through play</h3><p>Puzzles, stories and challenges that build real skills: maths, money, logic and reading.</p></div>
       <div class="card" style="--c:var(--berry)"><h3>For every generation</h3><p>From curious kids to teens and grandparents, made for families in every country.</p></div>
@@ -260,6 +364,7 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
   </div>
 </section>
 
+<svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" style="background:var(--cream)" aria-hidden="true"><path d="M0,45 C260,0 520,70 760,35 C1000,0 1240,60 1440,30 L1440,70 L0,70 Z" fill="#B8603A"/></svg>
 <section class="follow">
   <div class="wrap">
     <img src="assets/logo-mark-cream.png" alt="">
@@ -276,5 +381,56 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
   </div>
 </footer>
 
+
+<canvas id="confetti"></canvas>
+<script>
+// scroll reveal
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .15});
+document.querySelectorAll('.reveal').forEach((el, i) => { el.style.transitionDelay = (i % 3) * 0.08 + 's'; io.observe(el); });
+
+// puzzle of the day
+const P = [
+  {seq:[2,6,12,20,30], a:42, hint:'Look at the gaps: +4, +6, +8, +10 ...'},
+  {seq:[1,1,2,3,5,8], a:13, hint:'Add the two numbers before it.'},
+  {seq:[3,9,27,81], a:243, hint:'Each number is multiplied by the same amount.'},
+  {seq:[100,91,82,73], a:64, hint:'The same amount is taken away each time.'},
+  {seq:[1,4,9,16,25], a:36, hint:'1x1, 2x2, 3x3 ...'},
+  {seq:[5,10,20,40], a:80, hint:'Double it!'}
+];
+let k = Math.floor(Date.now() / 864e5) % P.length;
+const seq = document.getElementById('seq'), msg = document.getElementById('msg');
+function show() {
+  seq.innerHTML = P[k].seq.map((n, i) => `<span style="animation-delay:${i * .08}s">${n}</span>`).join('') +
+    '<input id="ans" inputmode="numeric" aria-label="Your answer" placeholder="?">';
+  msg.textContent = ''; document.getElementById('ans').addEventListener('keydown', e => { if (e.key === 'Enter') check(); });
+}
+function check() {
+  const v = parseInt(document.getElementById('ans').value, 10);
+  if (v === P[k].a) { msg.style.color = 'var(--teal)'; msg.textContent = 'Brilliant! You cracked it! 🎉'; confetti(); }
+  else { msg.style.color = 'var(--berry)'; msg.textContent = isNaN(v) ? 'Type a number in the box first.' : 'Not quite. Try again or take a hint!';
+         seq.classList.remove('shake'); void seq.offsetWidth; seq.classList.add('shake'); }
+}
+document.getElementById('check').onclick = check;
+document.getElementById('hint').onclick = () => { msg.style.color = 'var(--ink)'; msg.textContent = '💡 ' + P[k].hint; };
+document.getElementById('next').onclick = () => { k = (k + 1) % P.length; show(); };
+show();
+
+// confetti
+function confetti() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const c = document.getElementById('confetti'), x = c.getContext('2d');
+  c.width = innerWidth; c.height = innerHeight;
+  const cols = ['#26847C','#E8A830','#407CBC','#76529E','#C4485C','#B8603A'];
+  const bits = Array.from({length: 160}, () => ({x: innerWidth / 2, y: innerHeight / 2, vx: (Math.random() - .5) * 16, vy: Math.random() * -16 - 4,
+    s: Math.random() * 8 + 5, r: Math.random() * 6, c: cols[Math.floor(Math.random() * cols.length)]}));
+  let t = 0;
+  (function f() {
+    x.clearRect(0, 0, c.width, c.height);
+    bits.forEach(b => { b.vy += .45; b.x += b.vx; b.y += b.vy; b.r += .1;
+      x.save(); x.translate(b.x, b.y); x.rotate(b.r); x.fillStyle = b.c; x.fillRect(-b.s / 2, -b.s / 4, b.s, b.s / 2); x.restore(); });
+    if (++t < 140) requestAnimationFrame(f); else x.clearRect(0, 0, c.width, c.height);
+  })();
+}
+</script>
 </body>
 </html>

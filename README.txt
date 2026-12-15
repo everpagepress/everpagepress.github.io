@@ -14,9 +14,7 @@ PUT IT ONLINE FOR FREE (GitHub Pages - no cost, no ads)
 6. Put that link in the Instagram bio.
 
 WHEN NEW AMAZON LINKS ARRIVE
-In index.html replace  <div class="soon">Amazon link coming soon</div>
-with  <a class="btn btn-terra" href="https://www.amazon.com/dp/ASIN" target="_blank" rel="noopener">View on Amazon</a>
-(Sunken Submarine and Life Quest are still in review.)
+All 4 book links are live on the site (added 15 Dec 2026). For a new book, copy one <article class="book"> block.
 
 REVIEWS
 Add a reviews section only with real Amazon reviews. Never invent one.
