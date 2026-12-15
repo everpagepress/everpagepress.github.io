@@ -137,6 +137,7 @@ footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-wei
 .book{background:#FFFFFF}
 .floaters span{position:absolute;font-size:2.2rem;opacity:.9;animation:float 7s ease-in-out infinite;pointer-events:none;filter:drop-shadow(0 6px 8px rgba(20,45,80,.15))}
 .floaters .shape{border-radius:50%;opacity:.55}
+@media(max-width:760px){.floaters span:not(.shape){display:none}}
 @keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-18px) rotate(8deg)}}
 .stack img{transition:transform .35s ease}
 .stack:hover img:nth-child(1){transform:rotate(-12deg) translateX(-16px)}
