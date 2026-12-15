@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everpage Press · Books for Every Generation</title>
+<meta name="description" content="Everpage Press makes activity books, puzzle books and journals for curious minds of every age. Download our free Brain Games Puzzle Pack.">
+<link rel="icon" href="assets/favicon.png">
+<meta property="og:title" content="Everpage Press · Books for Every Generation">
+<meta property="og:description" content="Activity books, puzzle books and journals for every age. Free printable puzzle pack inside.">
+<meta property="og:image" content="assets/favicon.png">
+<style>
+:root{
+  --cream:#EFE5D3; --paper:#F8F3EA; --ink:#1F1B18; --terra:#B8603A; --gold:#B8955A;
+  --teal:#26847C; --sun:#E8A830; --sky:#407CBC; --plum:#76529E; --berry:#C4485C;
+  --serif:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;
+  --sans:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.6;font-size:18px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.kicker{font-family:var(--sans);font-weight:600;letter-spacing:.28em;text-transform:uppercase;font-size:.78rem;color:var(--terra)}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.15}
+h2{font-size:clamp(2rem,4vw,2.9rem);margin:.4rem 0 1rem}
+.rule{display:flex;align-items:center;gap:12px;justify-content:center;margin:18px auto 26px;color:var(--terra)}
+.rule:before,.rule:after{content:"";width:90px;height:2px;background:currentColor}
+.rule i{width:12px;height:12px;border:2px solid currentColor;transform:rotate(45deg)}
+.btn{display:inline-block;padding:15px 30px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;letter-spacing:.02em;transition:transform .15s ease, box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(60,40,20,.18)}
+.btn-terra{background:var(--terra);color:#fff}
+.btn-ink{background:var(--ink);color:var(--cream)}
+.btn-line{border:2px solid var(--ink);color:var(--ink)}
+section{padding:96px 0}
+.center{text-align:center}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(239,229,211,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(184,96,58,.25)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:44px}
+.brand span{font-family:var(--serif);letter-spacing:.22em;font-size:1.05rem}
+nav ul{display:flex;gap:28px;list-style:none;align-items:center}
+nav ul a{text-decoration:none;font-weight:600;font-size:.95rem}
+nav ul a:hover{color:var(--terra)}
+nav .btn{padding:10px 20px;font-size:.9rem}
+@media(max-width:760px){nav ul li.hide{display:none}}
+@media(max-width:520px){.brand span{font-size:.8rem;letter-spacing:.14em;white-space:nowrap}.brand img{height:36px}nav .btn{padding:9px 14px;font-size:.8rem;white-space:nowrap}.stack{height:340px}section{padding:70px 0}}
+
+/* hero */
+.hero{padding:90px 0 100px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.4rem);margin:14px 0 18px}
+.hero h1 em{color:var(--terra);font-style:italic}
+.hero p.lead{font-family:var(--serif);font-size:1.3rem;color:#5a4a3d;max-width:34rem;margin-bottom:32px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.tag{margin-top:34px;font-size:.8rem;letter-spacing:.3em;color:var(--terra);font-weight:600}
+.stack{position:relative;height:520px}
+.stack img{position:absolute;width:56%;border-radius:6px;box-shadow:0 24px 50px rgba(50,30,10,.28)}
+.stack img:nth-child(1){left:0;top:40px;transform:rotate(-8deg)}
+.stack img:nth-child(2){left:22%;top:0;transform:rotate(-2deg);z-index:2}
+.stack img:nth-child(3){right:0;top:60px;transform:rotate(7deg);z-index:1}
+.dots span{position:absolute;border-radius:50%;opacity:.85}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stack{height:420px}}
+
+/* pillars strip */
+.strip{background:var(--ink);color:var(--cream);padding:26px 0}
+.strip .wrap{display:flex;justify-content:space-around;flex-wrap:wrap;gap:16px}
+.strip div{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.06em}
+.strip b{width:14px;height:14px;border-radius:50%;display:inline-block}
+
+/* books */
+.books{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:40px}
+.book{background:var(--paper);border-radius:22px;padding:22px;box-shadow:0 14px 34px rgba(60,40,20,.10);display:flex;flex-direction:column;transition:transform .2s ease}
+.book:hover{transform:translateY(-6px)}
+.book img{border-radius:6px;box-shadow:0 10px 24px rgba(50,30,10,.22);margin-bottom:18px}
+.book .age{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#fff;padding:5px 12px;border-radius:999px;align-self:flex-start}
+.book h3{font-size:1.28rem;margin:12px 0 8px}
+.book p{font-size:.95rem;color:#5d5045;flex:1}
+.book .btn{margin-top:18px;text-align:center;padding:12px 18px;font-size:.92rem}
+.book .soon{margin-top:18px;text-align:center;font-size:.85rem;color:#8a7a6a;font-style:italic}
+@media(max-width:980px){.books{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.books{grid-template-columns:1fr}}
+
+/* inside */
+.inside{background:var(--paper)}
+.pages{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
+.pages figure{background:#fff;padding:10px;border-radius:10px;box-shadow:0 12px 28px rgba(60,40,20,.12);transform:rotate(var(--r))}
+.pages figcaption{font-size:.85rem;text-align:center;padding-top:8px;color:#6b5c50}
+@media(max-width:860px){.pages{grid-template-columns:repeat(2,1fr)}}
+
+/* free pack */
+.free{background:var(--teal);color:#fff;position:relative;overflow:hidden}
+.free .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.free .kicker{color:#ffe3a8}
+.free h2{color:#fff}
+.free ul{list-style:none;margin:18px 0 30px}
+.free li{padding:6px 0 6px 34px;position:relative}
+.free li:before{content:"";position:absolute;left:0;top:12px;width:20px;height:20px;border-radius:50%;background:var(--sun)}
+.previews{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.previews img{border-radius:10px;box-shadow:0 16px 34px rgba(0,0,0,.25)}
+.previews img:nth-child(odd){transform:rotate(-2deg)} .previews img:nth-child(even){transform:rotate(2deg) translateY(16px)}
+.btn-sun{background:var(--sun);color:var(--ink)}
+.small{font-size:.85rem;opacity:.85;margin-top:14px}
+@media(max-width:860px){.free .wrap{grid-template-columns:1fr}}
+
+/* about */
+.about .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:40px}
+.card{background:var(--paper);border-radius:22px;padding:34px 30px;box-shadow:0 12px 30px rgba(60,40,20,.08);border-top:5px solid var(--c)}
+.card h3{font-size:1.4rem;margin-bottom:10px}
+.card p{color:#5d5045}
+@media(max-width:860px){.about .grid{grid-template-columns:1fr}}
+
+/* follow */
+.follow{background:var(--terra);color:var(--cream);text-align:center;padding:90px 0}
+.follow img{height:120px;margin:0 auto 18px}
+.follow h2{color:#fff}
+.follow p{font-family:var(--serif);font-size:1.25rem;max-width:36rem;margin:0 auto 30px}
+.follow .btn{background:var(--cream);color:var(--ink)}
+
+footer{background:var(--ink);color:#cbbca6;padding:46px 0;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
+footer .tagline{letter-spacing:.28em;font-size:.75rem;color:var(--gold);font-weight:600}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/logo-mark.png" alt="Everpage Press logo"><span>EVERPAGE PRESS</span></a>
+    <ul>
+      <li class="hide"><a href="#books">Books</a></li>
+      <li class="hide"><a href="#inside">Look inside</a></li>
+      <li class="hide"><a href="#about">About</a></li>
+      <li><a class="btn btn-terra" href="#free">Free puzzle pack</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Independent publisher · Books for every generation</div>
+      <h1>Books worth <em>opening again</em> and again.</h1>
+      <p class="lead">Activity books, puzzle adventures and journals for curious minds of every age, from young explorers to grandparents.</p>
+      <div class="ctas">
+        <a class="btn btn-ink" href="#books">Explore our books</a>
+        <a class="btn btn-line" href="#free">Get the free puzzle pack</a>
+      </div>
+      <div class="tag">EVERY AGE · EVERY MIND · EVERY PAGE</div>
+    </div>
+    <div class="stack" aria-hidden="true">
+      <img src="assets/cover-star_base_nova.jpg" alt="">
+      <img src="assets/cover-money_quest.jpg" alt="">
+      <img src="assets/cover-life_quest.jpg" alt="">
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="wrap">
+    <div><b style="background:var(--teal)"></b>Brain games</div>
+    <div><b style="background:var(--sun)"></b>Screen-free fun</div>
+    <div><b style="background:var(--sky)"></b>Real-life skills</div>
+    <div><b style="background:var(--plum)"></b>Escape adventures</div>
+    <div><b style="background:var(--berry)"></b>For every age</div>
+  </div>
+</div>
+
+<section id="books">
+  <div class="wrap center">
+    <div class="kicker">Our books</div>
+    <h2>For kids, teens and grown-ups</h2>
+    <div class="rule"><i></i></div>
+    <div class="books" style="text-align:left">
+      <article class="book">
+        <img src="assets/cover-money_quest.jpg" alt="Money Quest on Coin Island book cover">
+        <span class="age" style="background:var(--sun)">Ages 8-12</span>
+        <h3>Money Quest on Coin Island</h3>
+        <p>A money adventure across 9 islands and 45 missions. Kids earn, save, budget and learn to spot scams, all without a screen.</p>
+        <a class="btn btn-terra" href="https://www.amazon.com/dp/B0HV7HP5GJ" target="_blank" rel="noopener">View on Amazon</a>
+      </article>
+      <article class="book">
+        <img src="assets/cover-star_base_nova.jpg" alt="Escape from Star Base Nova book cover">
+        <span class="age" style="background:var(--sky)">Ages 7-10</span>
+        <h3>Escape from Star Base Nova</h3>
+        <p>An escape-room puzzle adventure in space: 16 rooms, 38 puzzles and 2 secret codes. Book 1 of Escape with Bolt.</p>
+        <a class="btn btn-terra" href="https://www.amazon.com/dp/B0HVJ5KJSL" target="_blank" rel="noopener">View on Amazon</a>
+      </article>
+      <article class="book">
+        <img src="assets/cover-sunken_submarine.jpg" alt="Escape the Sunken Submarine book cover">
+        <span class="age" style="background:var(--teal)">Ages 7-10</span>
+        <h3>Escape the Sunken Submarine</h3>
+        <p>Race through 16 rooms of a submarine on the sea floor with 37 puzzles: mazes, Morse code, mini sudoku and more. Book 2 of Escape with Bolt.</p>
+        <div class="soon">Amazon link coming soon</div>
+      </article>
+      <article class="book">
+        <img src="assets/cover-life_quest.jpg" alt="Life Quest book cover">
+        <span class="age" style="background:var(--plum)">Teens 13-17</span>
+        <h3>Life Quest</h3>
+        <p>A 30-day level-up challenge for teens: real-life skills like money, cooking, online safety and goals, in 6 levels and 30 missions.</p>
+        <div class="soon">Amazon link coming soon</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="inside" id="inside">
+  <div class="wrap center">
+    <div class="kicker">Look inside</div>
+    <h2>Real pages. No surprises.</h2>
+    <div class="rule"><i></i></div>
+    <p style="max-width:40rem;margin:0 auto">A peek inside <em>Money Quest on Coin Island</em>: word hunts, mazes, money stories and logic puzzles, in full colour.</p>
+    <div class="pages">
+      <figure style="--r:-2deg"><img src="assets/inside-mq-12.jpg" alt="Money word hunt page"><figcaption>Money Word Hunt</figcaption></figure>
+      <figure style="--r:1.5deg"><img src="assets/inside-mq-19.jpg" alt="Maze page"><figcaption>Race to the Job Hut</figcaption></figure>
+      <figure style="--r:-1deg"><img src="assets/inside-mq-24.jpg" alt="Saving story page"><figcaption>Mo vs. Shelly</figcaption></figure>
+      <figure style="--r:2deg"><img src="assets/inside-mq-60.jpg" alt="Logic puzzle page"><figcaption>Market Day Logic</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="free" id="free">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Free printable · Ages 8-12</div>
+      <h2>Brain Games Puzzle Pack</h2>
+      <p>Six original puzzles to print at home or in class. Perfect for a rainy afternoon, a car ride or "I'm bored!"</p>
+      <ul>
+        <li>Number patterns</li>
+        <li>A secret number code</li>
+        <li>A maze and a money word hunt</li>
+        <li>Two money logic puzzles, with answers</li>
+      </ul>
+      <a class="btn btn-sun" href="assets/Everpage-Press-Free-Puzzle-Pack.pdf" download>Download the free pack (PDF)</a>
+      <p class="small">No sign-up needed. 7 pages, US Letter, free for home and classroom use.</p>
+    </div>
+    <div class="previews">
+      <img src="assets/pack-preview-1.jpg" alt="Puzzle pack cover">
+      <img src="assets/pack-preview-2.jpg" alt="Number patterns page">
+      <img src="assets/pack-preview-3.jpg" alt="Secret code page">
+      <img src="assets/pack-preview-4.jpg" alt="Maze page">
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap center">
+    <div class="kicker">About us</div>
+    <h2>Every page should be worth turning</h2>
+    <div class="rule"><i></i></div>
+    <p style="max-width:44rem;margin:0 auto;font-family:var(--serif);font-size:1.2rem;color:#5a4a3d">Screens are everywhere and attention is short. A good book still does what nothing else can: it makes us slow down, think, imagine and connect. That's why we make books that invite children to think, families to talk, and every reader to play and discover something new.</p>
+    <div class="grid" style="text-align:left">
+      <div class="card" style="--c:var(--teal)"><h3>Crafted with care</h3><p>Every page is designed, checked and refined before it reaches a reader.</p></div>
+      <div class="card" style="--c:var(--sun)"><h3>Learning through play</h3><p>Puzzles, stories and challenges that build real skills: maths, money, logic and reading.</p></div>
+      <div class="card" style="--c:var(--berry)"><h3>For every generation</h3><p>From curious kids to teens and grandparents, made for families in every country.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="follow">
+  <div class="wrap">
+    <img src="assets/logo-mark-cream.png" alt="">
+    <h2>New puzzles every week</h2>
+    <p>Brain games, screen-free ideas and fun facts for curious families. Follow along on Instagram.</p>
+    <a class="btn" href="https://www.instagram.com/everpagepress/" target="_blank" rel="noopener">Follow @everpagepress</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Everpage Press · Books for Every Generation</div>
+    <div class="tagline">EVERY AGE · EVERY MIND · EVERY PAGE</div>
+  </div>
+</footer>
+
+</body>
+</html>
